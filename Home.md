@@ -1,0 +1,1 @@
+For changes since 1.0, see [the changes page](Changes).
