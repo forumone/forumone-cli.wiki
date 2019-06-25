@@ -1,3 +1,7 @@
+# 1.0.2
+
+On Windows, the `$SSH_AUTH_SOCK` variable is rewritten to a more *nix-friendly version. This addresses an issue where, e.g., drush containers could not be started due to a bind mount containing a drive letter.
+
 # 1.0.1
 
 The `theme:build` and `theme:watch` commands have been deprecated. Projects using these commands to manage their theme builds should read the [migration guide](https://github.com/forumone/generator-web-starter/wiki/Gesso-2.x-Container-Migration) in `generator-web-starter`.
