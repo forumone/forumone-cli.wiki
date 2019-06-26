@@ -1,3 +1,7 @@
+# 1.1.0
+
+Added a `cap:stage` command to interact with `generator-web-starter`'s Capistrano stage creation functionality.
+
 # 1.0.2
 
 On Windows, the `$SSH_AUTH_SOCK` variable is rewritten to a more *nix-friendly version. This addresses an issue where, e.g., drush containers could not be started due to a bind mount containing a drive letter.
