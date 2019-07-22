@@ -1,4 +1,4 @@
-# Unreleased
+# 1.2.0
 
 Mac systems now require the use of [uber-common/docker-ssh-agent-forward](https://github.com/uber-common/docker-ssh-agent-forward) in order to forward `$SSH_AUTH_SOCK` into Linux containers. This works around [docker/for-mac#483](https://github.com/docker/for-mac/issues/483). ([#16](https://github.com/forumone/forumone-cli/pull/16))
 
