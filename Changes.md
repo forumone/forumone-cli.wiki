@@ -1,5 +1,9 @@
 # Unreleased
 
+Infrastructure: we are now linting with ESLint. ([#34](https://github.com/forumone/forumone-cli/pull/34))
+
+# 1.3.0
+
 Added a `doctor` command. This command does sanity checks (making sure the `docker` command is available) and attempts to diagnose issues (such as out-of-date tools or no SSH keys). ([#17](https://github.com/forumone/forumone-cli/pull/17))
 
 # 1.2.0
