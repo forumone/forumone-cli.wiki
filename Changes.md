@@ -1,4 +1,4 @@
-# Unreleased
+# 1.5.0
 
 * Infrastructure: we are now linting with ESLint. ([#34](https://github.com/forumone/forumone-cli/pull/34))
 * `f1 drush` and `f1 wp` now bind mount the user's SSH config in order to forward information about jump boxes. ([#36](https://github.com/forumone/forumone-cli/pull/36))
